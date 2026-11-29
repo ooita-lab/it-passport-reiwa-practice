@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ITパスポート試験の令和の公開問題800問で、10問ずつ演習と復習。">
+<title>ITパスポート 過去問演習</title>
+<link rel="stylesheet" href="style.css"><script src="bank.js" defer></script><script src="analysis.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="bar"><a class="brand" href="#home"><b>IP</b> ITパスポート</a><nav aria-label="学習メニュー"><a href="#home">問題演習</a><a href="#analysis">頻出分析</a><a href="#notebook">NotebookLM</a></nav></div></header>
+<main id="main" class="wrap">
+<section id="home">
+<div class="hero"><div><p class="eyebrow">ITパスポート試験</p><h1>令和の過去問演習</h1><p>まずは10問。解いた後は、間違えた問題から復習できます。</p></div><div class="hero-count"><strong>800</strong><span>問の公開問題<br>令和元年度秋期〜8年度</span></div></div>
+<div class="section-head"><h2>演習モードを選ぶ</h2><p id="progress"></p></div>
+<div class="modes">
+<button data-mode="ten"><span class="icon">≡</span><strong>10問ずつ解く</strong><span>新しい年度から問番号順に10問ずつ進める</span><b>演習を始める →</b></button>
+<button data-mode="review"><span class="icon warm">↻</span><strong>間違えた問題を復習</strong><span>前回不正解だった問題を最大10問ずつ解き直す</span><b id="review-label">復習を始める →</b></button>
+<button data-mode="random"><span class="icon purple">⤨</span><strong>ランダムに解く</strong><span>全年度から重複なしで出題する</span><b>出題数を選ぶ →</b></button>
+<button data-mode="year"><span class="icon green">▦</span><strong>年度別に解く</strong><span>選んだ年度の問1から問100まで解く</span><b>年度を選ぶ →</b></button>
+</div>
+<div id="setup" class="panel" hidden></div>
+<div class="notebook-banner"><div><h2>頻出のキーワード・テーマ・出題形式</h2><p>出題回数を比較し、設問と選択肢の実例を確認する。</p></div><a class="button light" href="#analysis">頻出分析を見る →</a></div>
+<div class="notebook-banner"><div><h2>NotebookLMで復習する</h2><p>公式解答を参照しながら、用語や選択肢の理由を確認する。</p></div><a class="button light" href="#notebook">教材と使い方 →</a></div>
+</section>
+<section id="quiz" hidden aria-label="問題演習"></section>
+<section id="results" hidden aria-label="演習結果"></section>
+<section id="analysis" hidden>
+<div class="hero"><div><p class="eyebrow">ITパスポート試験</p><h1>頻出分析</h1><p>令和元年度秋期〜8年度の公開問題800問から、学習する用語と出題例を探せます。</p></div></div>
+<div class="panel"><div class="row" aria-label="ランキング"><a class="button light" href="#analysis">キーワード</a><a class="button light" href="#analysis/topics">問題テーマ</a><a class="button light" href="#analysis/patterns">出題パターン</a></div><p id="method" class="subtle"></p><div id="rank"></div></div>
+</section>
+<section id="notebook" hidden>
+<div class="hero"><div><p class="eyebrow">ITパスポート試験</p><h1>NotebookLMで復習</h1><p>問題冊子と公式解答例を読み込ませて、迷った選択肢や用語を確認できます。</p></div></div>
+<div class="panel"><h2>教材を追加する</h2><ol><li>学習する年度の問題冊子と解答例を保存します。</li><li>NotebookLMでノートブックを作成し、問題冊子、公式解答例、OCR検索補助をソースに追加します。</li><li>OCR検索補助には読み取り誤りや図表の欠落があるため、元の問題冊子と公式解答例で確認してください。</li></ol><a class="button" href="https://notebooklm.google.com/" target="_blank" rel="noopener">NotebookLMを開く ↗</a></div>
+<div class="panel"><h2>年度別の教材</h2><div id="materials"></div></div>
+<div class="panel"><h2>質問例</h2><p>年度と問番号を自分の演習結果に置き換えて使えます。</p><div id="prompts"></div><p id="copy-status" role="status"></p></div>
+</section>
+</main>
+<footer><div class="wrap">出典　独立行政法人情報処理推進機構（IPA）<a href="https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/questions.html" target="_blank" rel="noopener">ITパスポート試験 公開問題・解答例 ↗</a><span>学習履歴はこのブラウザーに保存されます。</span></div></footer>
+</body></html>
